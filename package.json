@@ -1,0 +1,26 @@
+{
+  "name": "employee-attendance-backend",
+  "version": "1.0.0",
+  "description": "Backend for Employee Attendance System",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "attendance",
+    "employee",
+    "express",
+    "backend"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
